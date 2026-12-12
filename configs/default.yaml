@@ -1,0 +1,60 @@
+# CiteGuard-RAG — the ONE configuration used for every dataset.
+# Ablations (configs/ablations.yaml) override individual keys of this file.
+
+chunking:
+  chunk_words: 450          # ~600 tokens
+  overlap_words: 90         # ~120 tokens
+  max_page_span: 2          # a chunk never spans more than this many pages (documents with pages only)
+  min_chunk_words: 12
+
+retrieval:
+  embedding_model: BAAI/bge-base-en-v1.5
+  mode: hybrid              # hybrid | semantic | lexical
+  semantic_weight: 0.65     # lexical weight = 1 - semantic_weight
+  top_k: 8                  # candidates retrieved from the question's document
+  context_chunks: 4         # chunks given to the generator
+  dedup_similarity: 0.80
+
+generation:
+  backend: ollama           # ollama | fake (fake = offline smoke test, no model)
+  model: mistral
+  ollama_url: http://localhost:11434
+  temperature: 0
+  seed: 0
+  num_ctx: 4096
+  num_ctx_expanded: 8192    # context window for the evidence-expansion retry (all top_k chunks)
+  num_predict: 320
+  num_thread: 4             # CPU threads Ollama may use (lower = gentler on the Mac)
+  citation_repair: true     # attach a citation to uncited sentences (disclosed; raw citation validity is also reported)
+
+validation:
+  enabled: true
+  method: lexsem            # lexsem (lexical OR semantic) | nli | both
+  embedding_model: all-MiniLM-L6-v2
+  min_overlap: 0.10
+  min_semantic: 0.40
+  nli_model: cross-encoder/nli-deberta-v3-xsmall
+  min_entailment: 0.50
+  min_supported_ratio: 1.0  # every sentence must be supported
+  regenerate: true          # one validation-guided regeneration
+  expand_on_refusal: false  # retry once with all top_k chunks after a model refusal. Off: on dev it raised grounded
+                            # accuracy but doubled false answers on CUAD (overall 202/300 -> 195/300)
+  on_fail: refuse           # if the regenerated answer still fails: refuse (Algorithm 1)
+
+calibration:                # calibrated abstention: fitted on DEV predictions only
+  objective: accuracy       # accuracy = maximise dev keep/refuse accuracy | risk = cap dev error rate at target_risk
+  target_risk: 0.10         # used only with objective: risk
+
+evaluation:                 # after-the-fact scoring only; changing this section never changes answers
+  independent_model: cross-encoder/nli-deberta-v3-base   # a different, larger NLI model than the system's own
+  answer_f1_threshold: 0.30 # secondary answer-overlap metric (datasets with gold answer text)
+
+api:                        # hosted generators (bash run.sh api); never affects local runs
+  budget_usd: 8.0           # hard cap on total API spending, all runs together (results/api_spend.json)
+  prices_per_million:       # [input, output] USD per million tokens, list prices checked 2026-12-09
+    claude-haiku-5-5: [0.10, 0.50]
+    gpt-4.1-mini: [0.40, 1.60]
+    gpt-5-mini: [0.25, 2.00]
+
+run:
+  sleep_seconds: 0.0        # pause between questions (gentler on the CPU)

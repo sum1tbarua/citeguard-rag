@@ -1,0 +1,42 @@
+# Each ablation changes a few keys of configs/default.yaml.
+# kind: retrieval  -> retrieval metrics only, no language model (fast, cheap)
+# kind: full       -> the whole pipeline with the language model
+# datasets: which test sets it runs on
+
+retrieval:
+  emb_minilm:     {retrieval: {embedding_model: all-MiniLM-L6-v2}}
+  emb_e5:         {retrieval: {embedding_model: intfloat/e5-base-v2}}
+  mode_semantic:  {retrieval: {mode: semantic}}
+  mode_lexical:   {retrieval: {mode: lexical}}
+  w_0.80:         {retrieval: {semantic_weight: 0.80}}
+  w_0.50:         {retrieval: {semantic_weight: 0.50}}
+  w_0.35:         {retrieval: {semantic_weight: 0.35}}
+  chunk_300:      {chunking: {chunk_words: 300, overlap_words: 60}}
+  chunk_600:      {chunking: {chunk_words: 600, overlap_words: 120}}
+
+full:
+  validation_off:
+    datasets: [housing, privacyqa, cuad]
+    overrides: {validation: {enabled: false}}
+  raw_generation:
+    datasets: [housing]
+    overrides: {validation: {enabled: false}, generation: {citation_repair: false}}
+  no_regeneration:
+    datasets: [housing]
+    overrides: {validation: {regenerate: false}}
+  validator_nli:
+    datasets: [housing]
+    overrides: {validation: {method: nli}}
+  qwen:
+    datasets: [housing]
+    overrides: {generation: {model: "qwen2.5:7b-instruct"}}
+
+# Generator comparison: the same pipeline and prompt with hosted models (no tuning on any data).
+# Run with: bash run.sh api   (needs API keys in .env; spending capped by api.budget_usd)
+generators:
+  claude_haiku:
+    datasets: [housing, privacyqa, cuad]
+    overrides: {generation: {backend: anthropic, model: claude-haiku-5-5}}
+  gpt_mini:
+    datasets: [housing, privacyqa, cuad]
+    overrides: {generation: {backend: openai, model: gpt-4.1-mini}}
