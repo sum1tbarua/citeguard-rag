@@ -1,0 +1,24 @@
+# secrets
+.env
+
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+cache/
+.DS_Store
+
+# not redistributed: fetched by scripts/fetch_data.py
+data/housing/pdfs/
+data/privacyqa/raw/
+data/cuad/raw/
+
+# run outputs and human-check material (released separately)
+results/
+results_user/
+*.xlsx
+*KEY*.csv
+CiteGuard_human_check*
+
+# preprint-era code, kept privately
+legacy/

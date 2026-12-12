@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or the tenant-law benchmark, please cite it as below."
+title: "CiteGuard-RAG: Beyond Internal Validation in Evidence-Grounded Question Answering"
+type: software
+license: MIT
+repository-code: "https://github.com/sum1tbarua/citeguard-rag"
+authors:
+  - family-names: Barua
+    given-names: Sumit
+    affiliation: Western Michigan University
+  - family-names: Hong
+    given-names: Guan
+    affiliation: Western Michigan University
+  - family-names: Dursunoglu
+    given-names: Halil
+    affiliation: Western Michigan University
+  - family-names: Rodgers
+    given-names: Charles
+    affiliation: Western Michigan University
+  - family-names: Fong
+    given-names: Alvis
+    affiliation: Western Michigan University
+preferred-citation:
+  type: article
+  title: "CiteGuard-RAG: A Validation-Centered AI System for Evidence-Grounded Question Answering"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2609.15830"
+  authors:
+    - family-names: Barua
+      given-names: Sumit
+    - family-names: Hong
+      given-names: Guan
+    - family-names: Dursunoglu
+      given-names: Halil
+    - family-names: Rodgers
+      given-names: Charles
+    - family-names: Fong
+      given-names: Alvis

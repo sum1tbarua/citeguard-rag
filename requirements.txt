@@ -1,0 +1,14 @@
+# Python 3.10–3.12 (torch 2.3.1 has no wheels for 3.13)
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.1
+torch==2.3.1
+transformers==4.44.2
+sentence-transformers==3.0.1
+sentencepiece==0.2.0
+protobuf==5.27.3
+pymupdf==1.24.10
+pypdf==4.3.1
+requests==2.32.3
+pyyaml==6.0.2
+openpyxl==3.1.5
