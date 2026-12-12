@@ -3,7 +3,7 @@
 Code and evaluation data for **CiteGuard-RAG: Beyond Internal Validation in Evidence-Grounded Question
 Answering** (Sumit Barua, Guan Hong, Halil Dursunoglu, Charles Rodgers, Alvis Fong; Department of Computer
 Science, Western Michigan University). Manuscript under review; an earlier version is arXiv:2609.15830,
-whose results this release supersedes.
+whose results this release overrides.
 
 CiteGuard-RAG is a citation-constrained retrieval-augmented generation (RAG) pipeline that checks every answer
 sentence against the passage it cites, regenerates once on failure, and otherwise refuses. The paper asks how
@@ -98,4 +98,4 @@ addresses in `data/housing/sources.csv`.
 
 See `CITATION.cff`. Until the article is published, cite the preprint:
 
-> Barua, S., Hong, G., Dursunoglu, H., Rodgers, C., Fong, A. CiteGuard-RAG. arXiv:2609.15830, 2026.
+> Barua, S., Hong, G., Dursunoglu, H., Rodgers, C., & Fong, A. (2026). CiteGuard-RAG: A Validation-Centered AI System for Evidence-Grounded Question Answering. ArXiv. https://arxiv.org/abs/2609.15830
