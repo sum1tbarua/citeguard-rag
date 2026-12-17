@@ -1,0 +1,78 @@
+{
+  "fingerprint": "fa355e82f6",
+  "config": {
+    "chunking": {
+      "chunk_words": 450,
+      "overlap_words": 90,
+      "max_page_span": 2,
+      "min_chunk_words": 12
+    },
+    "retrieval": {
+      "embedding_model": "BAAI/bge-base-en-v1.5",
+      "mode": "hybrid",
+      "semantic_weight": 0.65,
+      "top_k": 8,
+      "context_chunks": 4,
+      "dedup_similarity": 0.8
+    },
+    "generation": {
+      "backend": "anthropic",
+      "model": "claude-haiku-5-5",
+      "ollama_url": "http://localhost:11434",
+      "temperature": 0,
+      "seed": 0,
+      "num_ctx": 4096,
+      "num_ctx_expanded": 8192,
+      "num_predict": 320,
+      "num_thread": 4,
+      "citation_repair": true
+    },
+    "validation": {
+      "enabled": true,
+      "method": "lexsem",
+      "embedding_model": "all-MiniLM-L6-v2",
+      "min_overlap": 0.1,
+      "min_semantic": 0.4,
+      "nli_model": "cross-encoder/nli-deberta-v3-xsmall",
+      "min_entailment": 0.5,
+      "min_supported_ratio": 1.0,
+      "regenerate": true,
+      "expand_on_refusal": false,
+      "on_fail": "refuse"
+    },
+    "calibration": {
+      "objective": "accuracy",
+      "target_risk": 0.1
+    },
+    "evaluation": {
+      "independent_model": "cross-encoder/nli-deberta-v3-base",
+      "answer_f1_threshold": 0.3
+    },
+    "api": {
+      "budget_usd": 8.0,
+      "prices_per_million": {
+        "claude-haiku-5-5": [
+          0.1,
+          0.5
+        ],
+        "gpt-4.1-mini": [
+          0.4,
+          1.6
+        ],
+        "gpt-5-mini": [
+          0.25,
+          2.0
+        ]
+      }
+    },
+    "run": {
+      "sleep_seconds": 0.0
+    }
+  },
+  "dataset": "cuad",
+  "split": "test",
+  "citeguard_version": "2.2.0",
+  "python": "3.12.16",
+  "model_digest": "hosted API: served model versions are recorded in results/api_spend.json",
+  "started": "2026-12-10 21:56:52"
+}

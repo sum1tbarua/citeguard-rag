@@ -1,0 +1,226 @@
+{
+  "agreement": [
+    {
+      "label": "relevance",
+      "annotators": "annotator_1 vs annotator_2",
+      "n": 63,
+      "percent_agreement": 98.4,
+      "kappa": 0.964,
+      "kappa_type": "Cohen"
+    },
+    {
+      "label": "correctness",
+      "annotators": "annotator_1 vs annotator_2",
+      "n": 63,
+      "percent_agreement": 85.7,
+      "kappa": 0.751,
+      "kappa_type": "Cohen"
+    },
+    {
+      "label": "grounding",
+      "annotators": "annotator_1 vs annotator_2",
+      "n": 63,
+      "percent_agreement": 87.3,
+      "kappa": 0.804,
+      "kappa_type": "Cohen"
+    },
+    {
+      "label": "correct (vs not), answered only",
+      "annotators": "annotator_1 vs annotator_2",
+      "n": 46,
+      "percent_agreement": 84.8,
+      "kappa": 0.454,
+      "kappa_type": "Cohen"
+    },
+    {
+      "label": "all supported (vs not), answered only",
+      "annotators": "annotator_1 vs annotator_2",
+      "n": 46,
+      "percent_agreement": 82.6,
+      "kappa": 0.633,
+      "kappa_type": "Cohen"
+    }
+  ],
+  "estimates": [
+    {
+      "labels": "annotator_1",
+      "estimate_of": "answered responses judged correct",
+      "n": 46,
+      "k": 41,
+      "estimate": 0.899,
+      "ci_lo": 0.8184,
+      "ci_hi": 0.96
+    },
+    {
+      "labels": "annotator_1",
+      "estimate_of": "answered responses judged correct or partially correct",
+      "n": 46,
+      "k": 41,
+      "estimate": 0.899,
+      "ci_lo": 0.8184,
+      "ci_hi": 0.96
+    },
+    {
+      "labels": "annotator_1",
+      "estimate_of": "refusals judged appropriate",
+      "n": 17,
+      "k": 14,
+      "estimate": 0.8314,
+      "ci_lo": 0.7002,
+      "ci_hi": 0.897
+    },
+    {
+      "labels": "annotator_1",
+      "estimate_of": "answered responses judged all supported",
+      "n": 46,
+      "k": 32,
+      "estimate": 0.7253,
+      "ci_lo": 0.665,
+      "ci_hi": 0.7857
+    },
+    {
+      "labels": "annotator_1",
+      "estimate_of": "system check passed: judged all supported",
+      "n": 46,
+      "k": 32,
+      "estimate": 0.7253,
+      "ci_lo": 0.665,
+      "ci_hi": 0.7857
+    },
+    {
+      "labels": "annotator_1",
+      "estimate_of": "independent check passed: judged all supported",
+      "n": 8,
+      "k": 8,
+      "estimate": 1.0,
+      "ci_lo": 1.0,
+      "ci_hi": 1.0
+    },
+    {
+      "labels": "annotator_1",
+      "estimate_of": "independent check failed: judged all supported",
+      "n": 38,
+      "k": 24,
+      "estimate": 0.663,
+      "ci_lo": 0.5889,
+      "ci_hi": 0.737
+    },
+    {
+      "labels": "annotator_1",
+      "estimate_of": "independent check agrees with human (all supported vs not)",
+      "n": 46,
+      "k": 22,
+      "estimate": 0.4597,
+      "ci_lo": 0.3408,
+      "ci_hi": 0.5856
+    },
+    {
+      "labels": "annotator_1",
+      "estimate_of": "system check agrees with human (all supported vs not)",
+      "n": 46,
+      "k": 32,
+      "estimate": 0.7253,
+      "ci_lo": 0.665,
+      "ci_hi": 0.7857
+    },
+    {
+      "labels": "annotator_1",
+      "estimate_of": "frozen metric 'grounded': judged correct",
+      "n": 36,
+      "k": 33,
+      "estimate": 0.9247,
+      "ci_lo": 0.8486,
+      "ci_hi": 1.0
+    },
+    {
+      "labels": "annotator_2",
+      "estimate_of": "answered responses judged correct",
+      "n": 46,
+      "k": 36,
+      "estimate": 0.8036,
+      "ci_lo": 0.705,
+      "ci_hi": 0.9003
+    },
+    {
+      "labels": "annotator_2",
+      "estimate_of": "answered responses judged correct or partially correct",
+      "n": 46,
+      "k": 43,
+      "estimate": 0.9397,
+      "ci_lo": 0.8787,
+      "ci_hi": 1.0
+    },
+    {
+      "labels": "annotator_2",
+      "estimate_of": "refusals judged appropriate",
+      "n": 17,
+      "k": 14,
+      "estimate": 0.8314,
+      "ci_lo": 0.7002,
+      "ci_hi": 0.897
+    },
+    {
+      "labels": "annotator_2",
+      "estimate_of": "answered responses judged all supported",
+      "n": 46,
+      "k": 26,
+      "estimate": 0.6041,
+      "ci_lo": 0.5234,
+      "ci_hi": 0.6847
+    },
+    {
+      "labels": "annotator_2",
+      "estimate_of": "system check passed: judged all supported",
+      "n": 46,
+      "k": 26,
+      "estimate": 0.6041,
+      "ci_lo": 0.5234,
+      "ci_hi": 0.6847
+    },
+    {
+      "labels": "annotator_2",
+      "estimate_of": "independent check passed: judged all supported",
+      "n": 8,
+      "k": 7,
+      "estimate": 0.8902,
+      "ci_lo": 0.7805,
+      "ci_hi": 1.0
+    },
+    {
+      "labels": "annotator_2",
+      "estimate_of": "independent check failed: judged all supported",
+      "n": 38,
+      "k": 19,
+      "estimate": 0.5391,
+      "ci_lo": 0.4409,
+      "ci_hi": 0.6373
+    },
+    {
+      "labels": "annotator_2",
+      "estimate_of": "independent check agrees with human (all supported vs not)",
+      "n": 46,
+      "k": 26,
+      "estimate": 0.5404,
+      "ci_lo": 0.422,
+      "ci_hi": 0.6554
+    },
+    {
+      "labels": "annotator_2",
+      "estimate_of": "system check agrees with human (all supported vs not)",
+      "n": 46,
+      "k": 26,
+      "estimate": 0.6041,
+      "ci_lo": 0.5234,
+      "ci_hi": 0.6847
+    },
+    {
+      "labels": "annotator_2",
+      "estimate_of": "frozen metric 'grounded': judged correct",
+      "n": 36,
+      "k": 29,
+      "estimate": 0.8286,
+      "ci_lo": 0.7302,
+      "ci_hi": 0.9247
+    }
+  ]
+}

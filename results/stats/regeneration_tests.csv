@@ -1,0 +1,5 @@
+dataset,reference,comparison,metric,n,ref_k,cmp_k,diff_pp,boot_ci_pp_lo,boot_ci_pp_hi,ref_only,cmp_only,p_exact,p_holm_if_added_to_family
+housing,no_regeneration,main,grounded,195,168,176,4.1,1.92,6.56,0,8,0.0078125,0.3203125
+housing,no_regeneration,main,false_refusal,195,20,12,-4.1,-6.56,-1.92,8,0,0.0078125,0.3203125
+housing,no_regeneration,main,false_answer,68,7,7,0.0,0.0,0.0,0,0,1.0,1.0
+housing,no_regeneration,main,overall,263,229,237,3.04,1.47,4.72,0,8,0.0078125,0.3203125

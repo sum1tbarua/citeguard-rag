@@ -1,0 +1,6 @@
+dataset,reference,comparison,metric,n,ref_k,cmp_k,diff_pp,boot_ci_pp_lo,boot_ci_pp_hi,ref_only,cmp_only,p_exact,p_holm_within_these
+housing,validation_off,main,independently_grounded,195,87,89,1.03,0.0,2.65,0,2,0.5,1.0
+privacyqa,validation_off,main,independently_grounded,166,38,37,-0.6,-1.9,0.0,1,0,1.0,1.0
+cuad,validation_off,main,independently_grounded,100,5,5,0.0,0.0,0.0,0,0,1.0,1.0
+housing,no_regeneration,main,independently_grounded,195,87,89,1.03,0.0,2.65,0,2,0.5,1.0
+housing,main,validator_nli,independently_grounded,195,89,75,-7.18,-12.75,-2.16,22,8,0.016124801710247993,0.08062400855123997

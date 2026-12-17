@@ -1,0 +1,10 @@
+dataset,reference,comparison,n,runtime_ref_k,runtime_cmp_k,runtime_p_holm_44,independent_ref_k,independent_cmp_k,independent_diff_pp,boot_ci_pp_lo,boot_ci_pp_hi,ref_only,cmp_only,p_exact,p_holm_within_9
+housing,main,claude_haiku,195,176,184,1.0,89,100,5.64,-4.19,15.92,27,38,0.21453919400817845,1.0
+housing,main,gpt_mini,195,176,184,0.666015625,89,105,8.21,0.0,16.39,20,36,0.04404654610215078,0.35237236881720624
+housing,claude_haiku,gpt_mini,195,184,184,1.0,100,105,2.56,-3.59,9.68,30,35,0.620144765081303,1.0
+privacyqa,main,claude_haiku,166,135,132,1.0,37,44,4.22,-1.9,9.77,22,29,0.4010619910279374,1.0
+privacyqa,main,gpt_mini,166,135,127,1.0,37,55,10.84,4.32,17.34,13,31,0.009559878856634896,0.08603890970971406
+privacyqa,claude_haiku,gpt_mini,166,132,127,1.0,44,55,6.63,3.37,10.0,22,33,0.17700136477035816,1.0
+cuad,main,claude_haiku,100,44,60,0.0160980224609375,5,10,5.0,-2.0,11.76,4,9,0.266845703125,1.0
+cuad,main,gpt_mini,100,44,62,0.0003204345703125,5,8,3.0,-3.96,10.0,5,8,0.5810546875,1.0
+cuad,claude_haiku,gpt_mini,100,60,62,1.0,10,8,-2.0,-8.08,4.12,6,4,0.75390625,1.0

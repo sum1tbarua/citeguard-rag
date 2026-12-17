@@ -1,0 +1,187 @@
+{
+  "housing/main": {
+    "raw_exact_refusal": 0,
+    "raw_refusal_phrase_inside_longer_text": 67,
+    "raw_hedged_with_however": 4,
+    "raw_empty": 0,
+    "decisions": {
+      "answered": 182,
+      "answered_after_regeneration": 8,
+      "refused_after_regeneration": 1,
+      "refused_by_model": 67,
+      "refused_validation_failed": 5
+    },
+    "answerable_outcome_by_retrieval": {
+      "answered_not_grounded|gold_in_topk_only": 6,
+      "answered_not_grounded|gold_not_retrieved": 1,
+      "grounded|gold_in_context": 176,
+      "refused|gold_in_context": 12
+    }
+  },
+  "housing/claude_haiku": {
+    "raw_exact_refusal": 63,
+    "raw_refusal_phrase_inside_longer_text": 0,
+    "raw_hedged_with_however": 0,
+    "raw_empty": 0,
+    "decisions": {
+      "answered": 191,
+      "answered_after_regeneration": 6,
+      "refused_by_model": 63,
+      "refused_validation_failed": 3
+    },
+    "answerable_outcome_by_retrieval": {
+      "answered_not_grounded|gold_in_topk_only": 6,
+      "answered_not_grounded|gold_not_retrieved": 1,
+      "grounded|gold_in_context": 184,
+      "refused|gold_in_context": 4
+    }
+  },
+  "housing/gpt_mini": {
+    "raw_exact_refusal": 64,
+    "raw_refusal_phrase_inside_longer_text": 0,
+    "raw_hedged_with_however": 0,
+    "raw_empty": 0,
+    "decisions": {
+      "answered": 197,
+      "refused_by_model": 64,
+      "refused_validation_failed": 2
+    },
+    "answerable_outcome_by_retrieval": {
+      "answered_not_grounded|gold_in_topk_only": 6,
+      "answered_not_grounded|gold_not_retrieved": 1,
+      "grounded|gold_in_context": 184,
+      "refused|gold_in_context": 4
+    }
+  },
+  "housing/qwen": {
+    "raw_exact_refusal": 68,
+    "raw_refusal_phrase_inside_longer_text": 1,
+    "raw_hedged_with_however": 1,
+    "raw_empty": 0,
+    "decisions": {
+      "answered": 188,
+      "answered_after_regeneration": 2,
+      "refused_after_regeneration": 1,
+      "refused_by_model": 69,
+      "refused_validation_failed": 3
+    },
+    "answerable_outcome_by_retrieval": {
+      "answered_not_grounded|gold_in_topk_only": 5,
+      "answered_not_grounded|gold_not_retrieved": 1,
+      "grounded|gold_in_context": 179,
+      "refused|gold_in_context": 9,
+      "refused|gold_in_topk_only": 1
+    }
+  },
+  "privacyqa/main": {
+    "raw_exact_refusal": 0,
+    "raw_refusal_phrase_inside_longer_text": 38,
+    "raw_hedged_with_however": 6,
+    "raw_empty": 0,
+    "decisions": {
+      "answered": 157,
+      "answered_after_regeneration": 1,
+      "refused_after_regeneration": 2,
+      "refused_by_model": 38,
+      "refused_validation_failed": 2
+    },
+    "answerable_outcome_by_retrieval": {
+      "answered_not_grounded|gold_in_topk_only": 4,
+      "grounded|gold_in_context": 135,
+      "refused|gold_in_context": 27
+    }
+  },
+  "privacyqa/claude_haiku": {
+    "raw_exact_refusal": 50,
+    "raw_refusal_phrase_inside_longer_text": 2,
+    "raw_hedged_with_however": 0,
+    "raw_empty": 0,
+    "decisions": {
+      "answered": 143,
+      "answered_after_regeneration": 1,
+      "refused_by_model": 52,
+      "refused_validation_failed": 4
+    },
+    "answerable_outcome_by_retrieval": {
+      "answered_not_grounded|gold_in_topk_only": 4,
+      "grounded|gold_in_context": 132,
+      "refused|gold_in_context": 30
+    }
+  },
+  "privacyqa/gpt_mini": {
+    "raw_exact_refusal": 67,
+    "raw_refusal_phrase_inside_longer_text": 0,
+    "raw_hedged_with_however": 0,
+    "raw_empty": 0,
+    "decisions": {
+      "answered": 133,
+      "refused_by_model": 67
+    },
+    "answerable_outcome_by_retrieval": {
+      "answered_not_grounded|gold_in_topk_only": 3,
+      "grounded|gold_in_context": 127,
+      "refused|gold_in_context": 35,
+      "refused|gold_in_topk_only": 1
+    }
+  },
+  "cuad/main": {
+    "raw_exact_refusal": 0,
+    "raw_refusal_phrase_inside_longer_text": 97,
+    "raw_hedged_with_however": 18,
+    "raw_empty": 0,
+    "decisions": {
+      "answered": 86,
+      "answered_after_regeneration": 3,
+      "refused_after_regeneration": 8,
+      "refused_by_model": 97,
+      "refused_validation_failed": 6
+    },
+    "answerable_outcome_by_retrieval": {
+      "answered_not_grounded|gold_in_topk_only": 6,
+      "answered_not_grounded|gold_not_retrieved": 12,
+      "grounded|gold_in_context": 44,
+      "refused|gold_in_context": 19,
+      "refused|gold_in_topk_only": 11,
+      "refused|gold_not_retrieved": 8
+    }
+  },
+  "cuad/claude_haiku": {
+    "raw_exact_refusal": 51,
+    "raw_refusal_phrase_inside_longer_text": 22,
+    "raw_hedged_with_however": 0,
+    "raw_empty": 0,
+    "decisions": {
+      "answered": 122,
+      "answered_after_regeneration": 4,
+      "refused_by_model": 73,
+      "refused_validation_failed": 1
+    },
+    "answerable_outcome_by_retrieval": {
+      "answered_not_grounded|gold_in_topk_only": 9,
+      "answered_not_grounded|gold_not_retrieved": 11,
+      "grounded|gold_in_context": 60,
+      "refused|gold_in_context": 3,
+      "refused|gold_in_topk_only": 8,
+      "refused|gold_not_retrieved": 9
+    }
+  },
+  "cuad/gpt_mini": {
+    "raw_exact_refusal": 94,
+    "raw_refusal_phrase_inside_longer_text": 0,
+    "raw_hedged_with_however": 0,
+    "raw_empty": 0,
+    "decisions": {
+      "answered": 105,
+      "answered_after_regeneration": 1,
+      "refused_by_model": 94
+    },
+    "answerable_outcome_by_retrieval": {
+      "answered_not_grounded|gold_in_topk_only": 4,
+      "answered_not_grounded|gold_not_retrieved": 9,
+      "grounded|gold_in_context": 62,
+      "refused|gold_in_context": 1,
+      "refused|gold_in_topk_only": 13,
+      "refused|gold_not_retrieved": 11
+    }
+  }
+}

@@ -1,0 +1,45 @@
+family,dataset,reference,comparison,metric,ref_k,cmp_k,p_holm,sens_ref_k,sens_cmp_k,sens_diff_pp,sens_p_exact,sens_p_holm,significant_before,significant_after
+1 validation on vs off,housing,validation_off,main,grounded,168,176,0.2890625,168,176,4.1,0.0078125,0.3046875,False,False
+1 validation on vs off,housing,validation_off,main,false_answer,7,7,1.0,11,11,0.0,1.0,1.0,False,False
+2 generator,housing,main,claude_haiku,grounded,176,184,1.0,176,184,4.1,0.057373046875,1.0,False,False
+2 generator,housing,main,claude_haiku,false_refusal,12,4,1.0,12,4,-4.1,0.057373046875,1.0,False,False
+2 generator,housing,main,claude_haiku,false_answer,7,6,1.0,11,6,-7.35,0.2265625,1.0,False,False
+2 generator,housing,main,gpt_mini,grounded,176,184,0.666015625,176,184,4.1,0.021484375,0.73046875,False,False
+2 generator,housing,main,gpt_mini,false_refusal,12,4,0.666015625,12,4,-4.1,0.021484375,0.73046875,False,False
+2 generator,housing,main,gpt_mini,false_answer,7,6,1.0,11,6,-7.35,0.2265625,1.0,False,False
+2 generator,housing,claude_haiku,gpt_mini,grounded,184,184,1.0,184,184,0.0,1.0,1.0,False,False
+2 generator,housing,claude_haiku,gpt_mini,false_refusal,4,4,1.0,4,4,0.0,1.0,1.0,False,False
+2 generator,housing,claude_haiku,gpt_mini,false_answer,6,6,1.0,6,6,0.0,1.0,1.0,False,False
+3 calibrated vs uncalibrated,housing,main,main+calibrated,false_answer,7,5,1.0,11,9,-2.94,0.5,1.0,False,False
+3 calibrated vs uncalibrated,housing,main,main+calibrated,false_refusal,12,15,1.0,12,15,1.54,0.25,1.0,False,False
+3 calibrated vs uncalibrated,housing,main,main+calibrated,overall,237,236,1.0,233,232,-0.38,1.0,1.0,False,False
+1 validation on vs off,privacyqa,validation_off,main,grounded,134,135,1.0,138,139,0.6,1.0,1.0,False,False
+1 validation on vs off,privacyqa,validation_off,main,false_answer,19,19,1.0,21,21,0.0,1.0,1.0,False,False
+2 generator,privacyqa,main,claude_haiku,grounded,135,132,1.0,139,132,-4.22,0.296206368599087,1.0,False,False
+2 generator,privacyqa,main,claude_haiku,false_refusal,27,30,1.0,23,30,4.22,0.296206368599087,1.0,False,False
+2 generator,privacyqa,main,claude_haiku,false_answer,19,8,0.419952392578125,21,8,-38.24,0.002349853515625,0.093994140625,False,False
+2 generator,privacyqa,main,gpt_mini,grounded,135,127,1.0,139,127,-7.23,0.03569813817739487,1.0,False,False
+2 generator,privacyqa,main,gpt_mini,false_refusal,27,36,1.0,23,36,7.83,0.0241195447742939,0.7718254327774048,False,False
+2 generator,privacyqa,main,gpt_mini,false_answer,19,3,0.001251220703125,21,3,-52.94,7.62939453125e-06,0.0003204345703125,True,True
+2 generator,privacyqa,claude_haiku,gpt_mini,grounded,132,127,1.0,132,127,-3.01,0.4048728942871094,1.0,False,False
+2 generator,privacyqa,claude_haiku,gpt_mini,false_refusal,30,36,1.0,30,36,3.61,0.30745625495910645,1.0,False,False
+2 generator,privacyqa,claude_haiku,gpt_mini,false_answer,8,3,1.0,8,3,-14.71,0.125,1.0,False,False
+3 calibrated vs uncalibrated,privacyqa,main,main+calibrated,false_answer,19,18,1.0,21,20,-2.94,1.0,1.0,False,False
+3 calibrated vs uncalibrated,privacyqa,main,main+calibrated,false_refusal,27,30,1.0,23,26,1.81,0.25,1.0,False,False
+3 calibrated vs uncalibrated,privacyqa,main,main+calibrated,overall,150,148,1.0,152,150,-1.0,0.625,1.0,False,False
+1 validation on vs off,cuad,validation_off,main,grounded,42,44,1.0,49,51,2.0,0.5,1.0,False,False
+1 validation on vs off,cuad,validation_off,main,false_answer,32,27,1.0,39,34,-5.0,0.0625,1.0,False,False
+2 generator,cuad,main,claude_haiku,grounded,44,60,0.0160980224609375,51,60,9.0,0.03515625,1.0,True,False
+2 generator,cuad,main,claude_haiku,false_refusal,38,20,0.11153211444616318,27,20,-7.0,0.26493089646101,1.0,False,False
+2 generator,cuad,main,claude_haiku,false_answer,27,46,0.09996511170174927,34,46,12.0,0.05761267291381955,1.0,False,False
+2 generator,cuad,main,gpt_mini,grounded,44,62,0.0003204345703125,51,62,11.0,0.0009765625,0.0400390625,True,True
+2 generator,cuad,main,gpt_mini,false_refusal,38,25,1.0,27,25,-2.0,0.8505540192127228,1.0,False,False
+2 generator,cuad,main,gpt_mini,false_answer,27,31,1.0,34,31,-3.0,0.7011080384254456,1.0,False,False
+2 generator,cuad,claude_haiku,gpt_mini,grounded,60,62,1.0,60,62,2.0,0.625,1.0,False,False
+2 generator,cuad,claude_haiku,gpt_mini,false_refusal,20,25,1.0,20,25,5.0,0.332305908203125,1.0,False,False
+2 generator,cuad,claude_haiku,gpt_mini,false_answer,46,31,0.2890625,46,31,-15.0,0.008130058646202087,0.3046875,False,False
+3 calibrated vs uncalibrated,cuad,main,main+calibrated,false_answer,27,19,0.2890625,34,26,-8.0,0.0078125,0.3046875,False,False
+3 calibrated vs uncalibrated,cuad,main,main+calibrated,false_refusal,38,45,0.5,27,34,7.0,0.015625,0.546875,False,False
+3 calibrated vs uncalibrated,cuad,main,main+calibrated,overall,117,125,0.2890625,117,125,4.0,0.0078125,0.3046875,False,False
+4 lexsem vs NLI validator,housing,main,validator_nli,grounded,176,83,8.683780844672898e-27,176,83,-47.69,2.0194839173657902e-28,8.683780844672898e-27,True,True
+4 lexsem vs NLI validator,housing,main,validator_nli,false_refusal,12,110,2.7767903863779616e-28,12,110,50.26,6.310887241768095e-30,2.7767903863779616e-28,True,True

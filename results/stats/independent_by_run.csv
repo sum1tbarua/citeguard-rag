@@ -1,0 +1,17 @@
+dataset,run,model,method,answered,system_supported,independent_all,independent_any,sentences,sentences_entailed,answerable,independently_grounded,false_answers,false_answers_independent_all,system_passed_independent_all,system_failed,system_failed_independent_all
+cuad,claude_haiku,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,126,126,13,107,498,258,100,10,46,2,13,0,0
+cuad,gpt_mini,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,106,106,10,93,414,203,100,8,31,2,10,0,0
+cuad,main,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,89,89,8,53,335,112,100,5,27,2,8,0,0
+cuad,validation_off,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,103,86,8,65,429,152,100,5,32,2,8,17,0
+housing,claude_haiku,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,197,197,105,181,502,367,195,100,6,1,105,0,0
+housing,gpt_mini,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,197,197,110,163,471,350,195,105,6,2,110,0,0
+housing,main,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,190,190,93,157,572,357,195,89,7,0,93,0,0
+housing,no_regeneration,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,182,182,91,149,512,318,195,87,7,0,91,0,0
+housing,qwen,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,190,190,140,173,381,321,195,133,5,3,140,0,0
+housing,raw_generation,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,196,130,77,158,679,358,195,74,7,0,77,66,0
+housing,validation_off,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,196,182,91,163,679,425,195,87,7,0,91,14,0
+housing,validator_nli,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,85,85,77,81,153,142,195,75,0,0,77,0,0
+privacyqa,claude_haiku,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,144,144,44,134,478,323,166,44,8,0,44,0,0
+privacyqa,gpt_mini,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,133,133,57,117,431,303,166,55,3,0,57,0,0
+privacyqa,main,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,158,158,41,113,471,226,166,37,19,3,41,0,0
+privacyqa,validation_off,cross-encoder/nli-deberta-v3-base,per-source-windows-v3,162,157,42,117,515,259,166,38,19,3,41,5,1

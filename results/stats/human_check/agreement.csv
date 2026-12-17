@@ -1,0 +1,6 @@
+label,annotators,n,percent_agreement,kappa,kappa_type
+relevance,annotator_1 vs annotator_2,63,98.4,0.964,Cohen
+correctness,annotator_1 vs annotator_2,63,85.7,0.751,Cohen
+grounding,annotator_1 vs annotator_2,63,87.3,0.804,Cohen
+"correct (vs not), answered only",annotator_1 vs annotator_2,46,84.8,0.454,Cohen
+"all supported (vs not), answered only",annotator_1 vs annotator_2,46,82.6,0.633,Cohen

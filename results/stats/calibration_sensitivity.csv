@@ -1,0 +1,10 @@
+calibration,threshold,dataset,grounded,false_refusal,false_answer,overall
+as fitted (calibration.json),0.362369,housing,173,15,5,236
+as fitted (calibration.json),0.362369,privacyqa,132,30,18,148
+as fitted (calibration.json),0.362369,cuad,44,45,19,125
+"refit, all dev",0.362369,housing,173,15,5,236
+"refit, all dev",0.362369,privacyqa,132,30,18,148
+"refit, all dev",0.362369,cuad,44,45,19,125
+"refit, near-duplicates excluded",0.374354,housing,173,15,5,236
+"refit, near-duplicates excluded",0.374354,privacyqa,131,31,18,147
+"refit, near-duplicates excluded",0.374354,cuad,44,45,18,126

@@ -1,0 +1,21 @@
+labels,estimate_of,n,k,estimate,ci_lo,ci_hi
+annotator_1,answered responses judged correct,46,41,0.899,0.8184,0.96
+annotator_1,answered responses judged correct or partially correct,46,41,0.899,0.8184,0.96
+annotator_1,refusals judged appropriate,17,14,0.8314,0.7002,0.897
+annotator_1,answered responses judged all supported,46,32,0.7253,0.665,0.7857
+annotator_1,system check passed: judged all supported,46,32,0.7253,0.665,0.7857
+annotator_1,independent check passed: judged all supported,8,8,1.0,1.0,1.0
+annotator_1,independent check failed: judged all supported,38,24,0.663,0.5889,0.737
+annotator_1,independent check agrees with human (all supported vs not),46,22,0.4597,0.3408,0.5856
+annotator_1,system check agrees with human (all supported vs not),46,32,0.7253,0.665,0.7857
+annotator_1,frozen metric 'grounded': judged correct,36,33,0.9247,0.8486,1.0
+annotator_2,answered responses judged correct,46,36,0.8036,0.705,0.9003
+annotator_2,answered responses judged correct or partially correct,46,43,0.9397,0.8787,1.0
+annotator_2,refusals judged appropriate,17,14,0.8314,0.7002,0.897
+annotator_2,answered responses judged all supported,46,26,0.6041,0.5234,0.6847
+annotator_2,system check passed: judged all supported,46,26,0.6041,0.5234,0.6847
+annotator_2,independent check passed: judged all supported,8,7,0.8902,0.7805,1.0
+annotator_2,independent check failed: judged all supported,38,19,0.5391,0.4409,0.6373
+annotator_2,independent check agrees with human (all supported vs not),46,26,0.5404,0.422,0.6554
+annotator_2,system check agrees with human (all supported vs not),46,26,0.6041,0.5234,0.6847
+annotator_2,frozen metric 'grounded': judged correct,36,29,0.8286,0.7302,0.9247

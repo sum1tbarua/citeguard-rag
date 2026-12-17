@@ -1,0 +1,9 @@
+qid,words_first,words_regenerated,similarity_without_citations
+TestPDF_2_q06,182,182,0.989
+TestPDF_3_q04,200,135,0.663
+TestPDF_4_q01,193,196,0.987
+TestPDF_5_q05,135,142,0.895
+TestPDF_6_q02,78,70,0.811
+TestPDF_7_q04,200,199,0.992
+TestPDF_11_q08,50,50,0.86
+TestPDF_12_q10,220,223,0.935
