@@ -13,12 +13,15 @@ data/housing/pdfs/
 data/privacyqa/raw/
 data/cuad/raw/
 
-# run outputs and human-check material (released separately)
-results/
+# local working copies, not released
 results_user/
-*.xlsx
-*KEY*.csv
+results/_smoke/
+results/api_spend.json
 CiteGuard_human_check*
+*KEY*.csv
+*.xlsx
+!results/human_check/annotator_1.xlsx
+!results/human_check/annotator_2.xlsx
 
 # preprint-era code, kept privately
-legacy/
+legacy/.vscode/
