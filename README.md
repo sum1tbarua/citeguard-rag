@@ -11,6 +11,46 @@ much evaluating such a verifier-gated system with its own acceptance check shape
 Every delivered answer is therefore scored twice: by the system's runtime check and by an independent entailment
 check the system never uses.
 
+## System overview
+
+```mermaid
+flowchart LR
+  subgraph RUN["CiteGuard-RAG runtime (frozen v2.2.0)"]
+    direction TB
+    A["PDF document + question"] --> B["Page-aware chunking<br/>450 words, 90-word overlap"]
+    B --> C["Hybrid retrieval<br/>bge-base + BM25, dense weight 0.65<br/>top 8, deduplicated, 4 sources kept"]
+    C --> D["LLM generator<br/>citation-constrained prompt"]
+    D --> E{"Refusal phrase?"}
+    E -->|yes| R["Standardized refusal"]
+    E -->|no| F["Citation repair"]
+    F --> G{"Every sentence supported?<br/>overlap ≥ 0.10 OR MiniLM ≥ 0.40"}
+    G -->|yes| OK["Answer with citations"]
+    G -->|"no, first answer: regenerate once with feedback"| D
+    G -->|"no, after regeneration"| R
+  end
+
+  subgraph EVAL["Evaluation"]
+    direction TB
+    S["Delivered outputs<br/>663 test questions, 3 generators, ablations"]
+    S --> RT["Runtime check<br/>the system's own validator"]
+    S --> IND["Independent check<br/>nli-deberta-v3-base, every sentence ≥ 0.50"]
+    S --> HUM["Blinded human check<br/>63 responses, 2 annotators"]
+    RT --> ST["Paired tests, Holm correction,<br/>document bootstrap"]
+    IND --> ST
+    HUM --> ST
+  end
+
+  OK --> S
+  R --> S
+
+  classDef stage fill:#f5f5f5,stroke:#555,color:#111
+  classDef decision fill:#fff8e1,stroke:#b38600,color:#111
+  classDef output fill:#e8eef7,stroke:#1f5fad,color:#111
+  class A,B,C,D,F,S,RT,IND,HUM,ST stage
+  class E,G decision
+  class OK,R output
+```
+
 ## What is here
 
 | Path | Contents |
