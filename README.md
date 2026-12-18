@@ -1,4 +1,5 @@
 # CiteGuard-RAG
+### Who grades the grader? Measuring how much a RAG system's own verifier shapes its results
 
 Code and evaluation data for **CiteGuard-RAG: Beyond Internal Validation in Evidence-Grounded Question
 Answering** (Sumit Barua, Guan Hong, Halil Dursunoglu, Charles Rodgers, Alvis Fong; Department of Computer
