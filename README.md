@@ -13,42 +13,50 @@ check the system never uses.
 
 ## System overview
 
+### Runtime pipeline
+
 ```mermaid
-flowchart LR
-  subgraph RUN["CiteGuard-RAG runtime (frozen v2.2.0)"]
-    direction TB
-    A["PDF document + question"] --> B["Page-aware chunking<br/>450 words, 90-word overlap"]
-    B --> C["Hybrid retrieval<br/>bge-base + BM25, dense weight 0.65<br/>top 8, deduplicated, 4 sources kept"]
-    C --> D["LLM generator<br/>citation-constrained prompt"]
+flowchart TB
+    A["PDF document + question"] --> B["Page-aware chunking"]
+    B --> C["Hybrid retrieval<br/>dense + BM25"]
+    C --> D["LLM generator<br/>cites a source in every sentence"]
     D --> E{"Refusal phrase?"}
     E -->|yes| R["Standardized refusal"]
     E -->|no| F["Citation repair"]
-    F --> G{"Every sentence supported?<br/>overlap ≥ 0.10 OR MiniLM ≥ 0.40"}
+    F --> G{"Every sentence<br/>supported?"}
     G -->|yes| OK["Answer with citations"]
-    G -->|"no, first answer: regenerate once with feedback"| D
-    G -->|"no, after regeneration"| R
-  end
+    G -->|"no, first answer:<br/>regenerate once"| D
+    G -->|"no, after<br/>regeneration"| R
 
-  subgraph EVAL["Evaluation"]
-    direction TB
-    S["Delivered outputs<br/>663 test questions, 3 generators, ablations"]
-    S --> RT["Runtime check<br/>the system's own validator"]
-    S --> IND["Independent check<br/>nli-deberta-v3-base, every sentence ≥ 0.50"]
+    classDef stage fill:#f5f5f5,stroke:#555,color:#111
+    classDef decision fill:#fff8e1,stroke:#b38600,color:#111
+    classDef output fill:#e8eef7,stroke:#1f5fad,color:#111
+    class A,B,C,D,F stage
+    class E,G decision
+    class OK,R output
+```
+
+| Stage | Setting (frozen v2.2.0) |
+|---|---|
+| Chunking | 450 words, 90-word overlap, at most 2 pages |
+| Retrieval | bge-base-en-v1.5 + BM25, dense weight 0.65, top 8 deduplicated, 4 passed to the generator |
+| Validation | content-word overlap ≥ 0.10 OR all-MiniLM-L6-v2 similarity ≥ 0.40, every sentence must pass |
+
+### Evaluation
+
+```mermaid
+flowchart LR
+    S["Delivered outputs<br/>663 test questions"] --> RT["Runtime check<br/>the system's own validator"]
+    S --> IND["Independent check<br/>NLI model the system never uses"]
     S --> HUM["Blinded human check<br/>63 responses, 2 annotators"]
-    RT --> ST["Paired tests, Holm correction,<br/>document bootstrap"]
-    IND --> ST
-    HUM --> ST
-  end
+    RT --> C["Compare conclusions"]
+    IND --> C
+    HUM --> C
 
-  OK --> S
-  R --> S
-
-  classDef stage fill:#f5f5f5,stroke:#555,color:#111
-  classDef decision fill:#fff8e1,stroke:#b38600,color:#111
-  classDef output fill:#e8eef7,stroke:#1f5fad,color:#111
-  class A,B,C,D,F,S,RT,IND,HUM,ST stage
-  class E,G decision
-  class OK,R output
+    classDef stage fill:#f5f5f5,stroke:#555,color:#111
+    classDef output fill:#e8eef7,stroke:#1f5fad,color:#111
+    class S,RT,IND,HUM stage
+    class C output
 ```
 
 ## What is here
